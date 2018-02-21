@@ -1,5 +1,3 @@
-# case: natural keys
-
 In this example, we treat `date` field with `DATE` type as natural key.
 
 ## mysql
